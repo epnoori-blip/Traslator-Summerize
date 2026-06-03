@@ -1,0 +1,21 @@
+# Virtual environment
+t1/
+venv/
+env/
+ENV/
+
+# Model cache & Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# HuggingFace cache 
+.cache/
+hf_cache/
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
